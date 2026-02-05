@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Event Dashboard</h1>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="form-panel">
+            <h2>Add New Event</h2>
+            <form id="eventForm">
+                <div class="form-group">
+                    <label for="eventTitle">Event Title</label>
+                    <input type="text" id="eventTitle" placeholder="e.g. Web Dev Workshop" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventDate">Event Date</label>
+                    <input type="date" id="eventDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventLocation">Location</label>
+                    <input type="text" id="eventLocation" placeholder="e.g. Room 304" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eventDesc">Description</label>
+                    <textarea id="eventDesc" rows="3" placeholder="Event details..."></textarea>
+                </div>
+
+                <button type="submit" id="addBtn">Add Event</button>
+            </form>
+        </section>
+
+        <section class="events-panel">
+            <h2>My Events</h2>
+            <div id="eventsContainer" class="events-grid">
+                <p id="emptyMessage">No events added yet. Fill out the form to start!</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
